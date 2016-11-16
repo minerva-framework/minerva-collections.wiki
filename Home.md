@@ -33,3 +33,5 @@ foreach($collection as $key => $item){
 // 1 => Audi A3 8L 1.8
 // 2 => Audi A3 8L 1.8T
 ```
+
+O método each foi desenvolvido para solucionar o problema de sugestão que existe nas IDEs por conta do tipo flexível de tipagem do PHP. Definindo o tipo do parâmetro do _callback_ a IDE realiza as sugestões dos métodos normalmente.
