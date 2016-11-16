@@ -112,13 +112,20 @@ Com esse método é possível gerar uma nova coleção de dados a partir de um c
 
 // Adicionando as maçãs em um cesto
 $cesto = new Collection();
-$cesto->add(['fruta' => 'maçã', 'podre' => true]);
-$cesto->add(['fruta' => 'maçã', 'podre' => true]);
-$cesto->add(['fruta' => 'maçã', 'podre' => false]);
-$cesto->add(['fruta' => 'maçã', 'podre' => false]);
+$cesto->add(['nome' => 'maçã', 'podre' => true]);
+$cesto->add(['nome' => 'maçã', 'podre' => true]);
+$cesto->add(['nome' => 'maçã', 'podre' => false]);
+$cesto->add(['nome' => 'maçã', 'podre' => false]);
 
-// Selecionando as maças boas
 $cestoBom = $cesto->filter(function($fruta){
    return $fruta['podre'] === false;
 });
+
+$cestoBom->each(function($fruta, $key){
+   echo "A fruta {$fruta['nome']} {$key} está podre? {$fruta['podre']}";
+});
+
+// A fruta maçã 2 está podre? false
+// A fruta maçã 3 está podre? false
+
 ```
