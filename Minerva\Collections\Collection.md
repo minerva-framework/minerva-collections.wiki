@@ -99,4 +99,7 @@ $garagem->setCapacity(1);
 $garagem->offsetUnset(1); // Remove a BMW
 $garagem->setCapacity(1);
 // Agora sim
+
+$garagem->add(new Carro('BMW M3 1995'));
+// MaxCapacityReachedException
 ```
