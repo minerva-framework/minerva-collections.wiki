@@ -14,4 +14,11 @@ echo $collection->offsetGet(0);
 
 echo $collection[1];
 // Audi A3 8L 1.8
+
+$collection->each(function($item, $key){
+   echo $key . ' => ' . $item
+});
+// Audi A3 8L 1.6
+// Audi A3 8L 1.8
+// Audi A3 8L 1.8T
 ```
