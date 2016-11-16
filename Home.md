@@ -3,7 +3,7 @@ A biblioteca de coleções do minerva-framework tem como objetivo proporcionar u
 ## Minerva\Collection\Collection
 Uma coleção é um conjunto de dados armazenados onde não são identificados por uma chave e sim apenas por sua ordem dentro da array. O modelo de armazenamento é igual o de uma pilha, entretanto sua acessibilidade é a mesma de uma array. Todo tipo de coleção de dados implementa [ArrayAccess](http://php.net/manual/pt_BR/class.arrayaccess.php) e [Iterator](http://php.net/manual/pt_BR/class.iterator.php).
 
-### add($item)
+### add($item) : void
 
 Os dados de uma coleção podem ser inseridos normalmente utilizando o método _**add($item)**_ e o acesso aos dados pode ser feito através do método _**offsetGet($offset)**_, _**each(callable $callback)**_ ou então utilizando a estrutura normal de array uma vez que as coleções implementam a interface [ArrayAccess](http://php.net/manual/pt_BR/class.arrayaccess.php).
 
@@ -34,7 +34,7 @@ foreach($collection as $key => $item){
 // 2 => Audi A3 8L 1.8T
 ```
 
-### each($item, $key)
+### each($item, $key) : void
 O método each foi desenvolvido para solucionar o problema de sugestão que existe nas IDEs por conta do tipo flexível de tipagem do PHP. Definindo o tipo do parâmetro do _callback_ a IDE realiza as sugestões dos métodos normalmente.
 
 ```php
