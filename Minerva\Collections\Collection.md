@@ -81,4 +81,4 @@ $solitaria->isReadOnly();
 ```
 
 ### void setCapacity(int $capacity)
-No caso precisar de uma coleção de capacidade limitada, mas que não é fechada para escrita
+No caso de se precisar de uma coleção de capacidade limitada, mas que não é fechada para escrita, pode usar o método setCapacity.
