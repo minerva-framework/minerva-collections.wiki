@@ -92,4 +92,7 @@ $garagem->add(new Carro('BMW M3 1995'));
 $garagem->add(new Carro('Fiat Marea Turbo'));
 // MaxCapacityReachedException
 // (não vamos explodir a garagem, certo?)
+
+$garagem->setCapacity(1);
+// InvalidCapacityException 
 ```
