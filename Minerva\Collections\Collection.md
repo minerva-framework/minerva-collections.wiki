@@ -1,0 +1,84 @@
+Uma coleção é um conjunto de dados armazenados onde não são identificados por uma chave e sim apenas por sua ordem dentro da array. O modelo de armazenamento é igual o de uma pilha, entretanto sua acessibilidade é a mesma de uma array. Todo tipo de coleção de dados implementa [ArrayAccess](http://php.net/manual/pt_BR/class.arrayaccess.php) e [Iterator](http://php.net/manual/pt_BR/class.iterator.php).
+
+### void add(mixed $item)
+
+Os dados de uma coleção podem ser inseridos normalmente utilizando o método _**add($item)**_ e o acesso aos dados pode ser feito através do método _**offsetGet($offset)**_, _**each(callable $callback)**_ ou então utilizando a estrutura normal de array uma vez que as coleções implementam a interface [ArrayAccess](http://php.net/manual/pt_BR/class.arrayaccess.php).
+
+```php
+$collection = new Collection();
+$collection->add('Audi A3 8L 1.6');
+$collection->add('Audi A3 8L 1.8');
+$collection->add('Audi A3 8L 1.8T');
+
+echo $collection->offsetGet(0);
+// Audi A3 8L 1.6
+
+echo $collection[1];
+// Audi A3 8L 1.8
+
+$collection->each(function($item, $key){
+   echo $key . ' => ' . $item
+});
+// 0 => Audi A3 8L 1.6
+// 1 => Audi A3 8L 1.8
+// 2 => Audi A3 8L 1.8T
+
+foreach($collection as $key => $item){
+   echo $key . ' => ' . $item
+}
+// 0 => Audi A3 8L 1.6
+// 1 => Audi A3 8L 1.8
+// 2 => Audi A3 8L 1.8T
+```
+
+### void each(callable $callback)
+O método each foi desenvolvido para solucionar o problema de sugestão que existe nas IDEs por conta do tipo flexível de tipagem do PHP. Definindo o tipo do parâmetro do _callback_ a IDE realiza as sugestões dos métodos normalmente.
+
+```php
+$collection->map(function(Carro $carro){
+    // Quando for digitar aqui as propriedades de carro
+    // serão sugeridas normalmente pela ide.
+});
+```
+
+Para obter uma tipagem em um foreach, ou for, é necessário realizar uma adaptação da documentação, que por sinal não fica muito elegante nem concreta.
+```php
+/**
+ * @var \DateTime[] $collection
+ */
+$collection = new Collection();
+$collection->add(new \DateTime('1995-05-04'));
+$collection->add(new \DateTime('1995-05-05'));
+        
+foreach ($collection as $data){
+   // Aqui o autocomplete funcionará
+}
+```
+
+### void lock()
+
+O método _**void lock()**_ serve para fechar uma coleção, tornando a mesma acessível somente para leitura e não mais para inserção. A verificação de se a classe está aberta ou fechada pode ser feita pelo método _**bool isReadOnly()**_. Uma vez que a classe é fechada não tem como adicionar novos itens ou remover itens existentes.
+
+```php
+$solitaria = new Collection();
+$solitaria->add('Luiz Inácio Lula da Silva');
+$solitaria->lock();
+
+$solitaria->add('Dilma Vana Rousseff');
+// ReadOnlyStorageException
+
+$solitaria->offsetUnset(0);
+// ReadOnlyStorageException
+
+$solitaria->clear();
+// ReadOnlyStorageException
+
+$solitaria[0] = null;
+// ReadOnlyStorageException
+
+$solitaria->isReadOnly();
+// true
+```
+
+### void setCapacity(int $capacity)
+No caso precisar de uma coleção de capacidade limitada, mas que não é fechada para escrita
