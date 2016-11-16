@@ -43,7 +43,7 @@ $collection->map(function(Carro $carro){
 });
 ```
 
-Para obter uma tipagem em um foreach, ou for, é necessário realizar uma adaptação da documentação, oque para
+Para obter uma tipagem em um foreach, ou for, é necessário realizar uma adaptação da documentação, que por sinal não fica muito elegante.
 ```php
 /**
  * @var \DateTime[] $collection
