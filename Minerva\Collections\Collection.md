@@ -110,10 +110,15 @@ Com esse método é possível gerar uma nova coleção de dados a partir de um c
 
 ```php
 
-$cesta = new Collection();
-$cesta->add(['fruta' => 'maçã', 'podre' => true]);
-$cesta->add(['fruta' => 'maçã', 'podre' => true]);
-$cesta->add(['fruta' => 'maçã', 'podre' => false]);
-$cesta->add(['fruta' => 'maçã', 'podre' => false]);
+// Adicionando as maçãs em um cesto
+$cesto = new Collection();
+$cesto->add(['fruta' => 'maçã', 'podre' => true]);
+$cesto->add(['fruta' => 'maçã', 'podre' => true]);
+$cesto->add(['fruta' => 'maçã', 'podre' => false]);
+$cesto->add(['fruta' => 'maçã', 'podre' => false]);
 
+// Selecionando as maças boas
+$cestoBom = $cesto->filter(function($fruta){
+   return $fruta['podre'] === false;
+});
 ```
