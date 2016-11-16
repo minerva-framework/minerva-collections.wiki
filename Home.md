@@ -11,4 +11,7 @@ $collection->add('Audi A3 8L 1.8T');
 
 echo $collection->offsetGet(0);
 // Audi A3 8L 1.6
+
+echo $collection[1];
+// Audi A3 8L 1.8
 ```
