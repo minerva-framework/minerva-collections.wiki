@@ -82,3 +82,10 @@ $solitaria->isReadOnly();
 
 ### void setCapacity(int $capacity)
 No caso de se precisar de uma coleção de capacidade limitada, mas que não é fechada para escrita, pode usar o método setCapacity.
+
+```php
+$garagem = new Collection();
+$garagem->setCapacity(2);
+$garagem->add(new Carro('A3 1.8T 2006');
+$garagem->add(new Carro('BMW M3 1995'));
+```
