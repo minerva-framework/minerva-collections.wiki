@@ -152,3 +152,5 @@ echo $collection[0]; // 1
 echo $collection[1]; // 2
 echo $collection[2]; // 3
 ```
+
+Quando setamos o parâmetro _**$override = false**_ se já na array de destino já houver uma chave com o mesmo nome ela não será sobrescrita como quando o parâmetro _**$override = true**_.
