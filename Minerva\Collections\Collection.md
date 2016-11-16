@@ -167,3 +167,14 @@ $collection->copyTo($array, false);
 // $array = [9, 2, 3]
 
 ```
+
+### int count()
+
+Conta o número de elementos existentes numa coleção
+
+```php
+$paises = new Collection();
+$paises->add('Alemanha');
+$paises->add('Itália');
+$paises->add('Japão');
+```
