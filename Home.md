@@ -69,4 +69,7 @@ $solitaria->lock();
 
 $solitaria->add('Dilma Vana Rousseff');
 // ReadOnlyStorageException
+
+$solitaria->offsetUnset(0);
+// ReadOnlyStorageException
 ```
