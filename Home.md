@@ -44,3 +44,7 @@ $collection->map(function(Carro $carro){
 ```
 
 Para obter uma tipagem em um foreach, ou for, é necessário realizar uma adaptação da documentação.
+```php
+foreach($collection as $carro){
+}
+```
