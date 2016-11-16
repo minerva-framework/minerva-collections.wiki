@@ -78,4 +78,9 @@ $solitaria->clear();
 
 $solitaria[0] = null;
 // ReadOnlyStorageException
+
+$solitaria->isReadOnly();
+// true
 ```
+
+No caso precisar de uma coleção de capacidade limitada, mas que não é fechada para escrita
