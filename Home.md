@@ -45,6 +45,15 @@ $collection->map(function(Carro $carro){
 
 Para obter uma tipagem em um foreach, ou for, é necessário realizar uma adaptação da documentação.
 ```php
-foreach($collection as $carro){
+/**
+ * @var \DateTime[] $collection
+ */
+$collection = new Collection();
+$collection->add(new \DateTime('1995-05-04'));
+$collection->add(new \DateTime('1995-05-05'));
+        
+foreach ($collection as $data)
+{
+   // Aqui o autocomplete funcionará
 }
 ```
