@@ -78,6 +78,7 @@ $solitaria->clear();
 
 $helicopteroDeFuga = new Collection();
 $helicopteroDeFuga->add($solitaria->offsetGet(0));
+$helicopteroDeFuga->add($dinheiroDoMaisMedicosVindoDeCuba);
 
 $solitaria[0] = null;
 // ReadOnlyStorageException
