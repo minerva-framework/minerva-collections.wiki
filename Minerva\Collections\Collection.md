@@ -103,3 +103,5 @@ $garagem->setCapacity(1);
 $garagem->add(new Carro('BMW M3 1995'));
 // MaxCapacityReachedException
 ```
+
+### Collection filter(callable $callback)
