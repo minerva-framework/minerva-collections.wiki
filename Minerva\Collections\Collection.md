@@ -177,4 +177,7 @@ $paises = new Collection();
 $paises->add('Alemanha');
 $paises->add('Itália');
 $paises->add('Japão');
+
+echo $paises->count();
+// 3
 ```
