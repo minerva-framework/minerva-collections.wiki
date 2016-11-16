@@ -42,3 +42,5 @@ $collection->map(function(Carro $carro){
     // serão sugeridas normalmente pela ide.
 });
 ```
+
+Para obter uma tipagem em um foreach, ou for, é necessário realizar uma adaptação da documentação.
