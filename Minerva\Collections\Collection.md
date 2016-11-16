@@ -129,3 +129,26 @@ $cestoBom->each(function($fruta, $key){
 // A fruta maçã 3 está podre? false
 
 ```
+
+### void copyTo($array, $override = true)
+
+Esse método serve para exportar elementos de uma coleção para uma array ou para outra coleção.
+
+```php
+$array = [3, 2, 1, 4, 5, 6];
+
+$collection = new Collection();
+$collection->add(1);
+$collection->add(2);
+$collection->add(3);
+$collection->add(4);
+$collection->add(5);
+$collection->add(6);
+$collection->add(7);
+
+$collection->copyTo($array);
+
+echo $collection[0]; // 1
+echo $collection[1]; // 2
+echo $collection[2]; // 3
+```
