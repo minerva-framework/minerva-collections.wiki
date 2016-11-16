@@ -86,6 +86,10 @@ No caso de se precisar de uma coleção de capacidade limitada, mas que não é 
 ```php
 $garagem = new Collection();
 $garagem->setCapacity(2);
-$garagem->add(new Carro('A3 1.8T 2006');
+$garagem->add(new Carro('Audi A3 1.8T 2006');
 $garagem->add(new Carro('BMW M3 1995'));
+
+$garagem->add(new Carro('Fiat Marea Turbo'));
+// MaxCapacityReachedException
+// (não vamos explodir a garagem, certo?)
 ```
