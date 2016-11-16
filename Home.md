@@ -75,4 +75,10 @@ $solitaria->offsetUnset(0);
 
 $solitaria->clear();
 // ReadOnlyStorageException
+
+$helicopteroDeFuga = new Collection();
+$helicopteroDeFuga->add($solitaria->offsetGet(0));
+
+$solitaria[0] = null;
+// ReadOnlyStorageException
 ```
