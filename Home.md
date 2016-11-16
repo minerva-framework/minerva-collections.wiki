@@ -57,3 +57,5 @@ foreach ($collection as $data){
    // Aqui o autocomplete funcionará
 }
 ```
+
+### lock() : void
