@@ -35,3 +35,10 @@ foreach($collection as $key => $item){
 ```
 
 O método each foi desenvolvido para solucionar o problema de sugestão que existe nas IDEs por conta do tipo flexível de tipagem do PHP. Definindo o tipo do parâmetro do _callback_ a IDE realiza as sugestões dos métodos normalmente.
+
+```php
+$collection->map(function(Carro $carro){
+    // Quando for digitar aqui as propriedades de carro
+    // serão sugeridas normalmente pela ide.
+});
+```
