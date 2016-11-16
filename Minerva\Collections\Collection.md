@@ -105,3 +105,15 @@ $garagem->add(new Carro('BMW M3 1995'));
 ```
 
 ### Collection filter(callable $callback)
+
+Com esse método é possível gerar uma nova coleção de dados a partir de um coleção já existente utilizando suas propriedades com parâmetros para definição de critérios.
+
+```php
+
+$cesta = new Collection();
+$cesta->add(['fruta' => 'maçã', 'podre' => true]);
+$cesta->add(['fruta' => 'maçã', 'podre' => true]);
+$cesta->add(['fruta' => 'maçã', 'podre' => false]);
+$cesta->add(['fruta' => 'maçã', 'podre' => false]);
+
+```
