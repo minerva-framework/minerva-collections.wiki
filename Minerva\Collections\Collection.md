@@ -106,7 +106,7 @@ $garagem->add(new Carro('BMW M3 1995'));
 
 ### Collection filter(callable $callback)
 
-Com esse método é possível gerar uma nova coleção de dados a partir de um coleção já existente utilizando suas propriedades com parâmetros para definição de critérios.
+Com esse método é possível gerar uma nova coleção de dados a partir de um coleção já existente utilizando as propriedades dos itens armazenados como parâmetro. Lembrando que o método filter retorna um clone da coleção filtrada com apenas as propriedades que atendem ao critério de filtragem.
 
 ```php
 
