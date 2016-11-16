@@ -95,4 +95,8 @@ $garagem->add(new Carro('Fiat Marea Turbo'));
 
 $garagem->setCapacity(1);
 // InvalidCapacityException 
+
+$garagem->offsetUnset(1); // Remove a BMW
+$garagem->setCapacity(1);
+// Agora sim
 ```
