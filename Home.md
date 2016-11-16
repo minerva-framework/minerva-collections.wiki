@@ -21,4 +21,11 @@ $collection->each(function($item, $key){
 // 0 => Audi A3 8L 1.6
 // 1 => Audi A3 8L 1.8
 // 2 => Audi A3 8L 1.8T
+
+foreach($collection as $key => $item){
+   echo $key . ' => ' . $item
+}
+// 0 => Audi A3 8L 1.6
+// 1 => Audi A3 8L 1.8
+// 2 => Audi A3 8L 1.8T
 ```
