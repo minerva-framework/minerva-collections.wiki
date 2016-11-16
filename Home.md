@@ -61,3 +61,9 @@ foreach ($collection as $data){
 ### void lock()
 
 O método _**void lock()**_ serve para fechar uma coleção, tornando a mesma acessível somente para leitura e não mais para inserção. A verificação de se a classe está aberta ou fechada pode ser feita pelo método _**bool isReadOnly()**_.
+
+```php
+$solitaria = new Collection();
+$solitaria->add('Luiz Inácio Lula da Silva');
+$solitaria->lock();
+```
