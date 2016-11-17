@@ -1,1 +1,1 @@
-O dicionário agrega todas as funções existentes em uma Collection, exceto o método **void add($item)**.
+O dicionário agrega todas as funções existentes em uma Collection, exceto o método **add($item)**.
