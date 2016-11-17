@@ -1,0 +1,1 @@
+A instalação da biblioteca para uso é simples e pode ser feita através do composer.
