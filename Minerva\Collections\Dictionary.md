@@ -1,3 +1,5 @@
 O dicionário agrega todas as funções existentes em uma Collection, exceto o método **add($item)**. Nessa documentação irei me reservar apenas a documentar as especializações da classe Dictionary.
 
 ### void offsetSet($offset, $value)
+
+Diferente da coleção, o dicionário não tem um padrão numerico para definição de suas chaves. Assim qualquer valor dos tipos int, float, bool e string podem ser utilizados. 
