@@ -1,4 +1,4 @@
-O dicionário agrega todas as funções existentes em uma Collection, exceto o método **add($item)**. Nessa documentação irei me reservar apenas a documentar as especializações da classe [https://github.com/minerva-framework/minerva-collections/wiki/Minerva%5CCollections%5CDictionary](Dictionary).
+O dicionário agrega todas as funções existentes em uma Collection, exceto o método **add($item)**. Nessa documentação irei me reservar apenas a documentar as especializações da classe [Dictionary](https://github.com/minerva-framework/minerva-collections/wiki/Minerva%5CCollections%5CDictionary).
 
 ### void offsetSet($offset, $value)
 
