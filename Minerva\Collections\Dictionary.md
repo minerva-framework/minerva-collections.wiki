@@ -3,3 +3,9 @@ O dicionário agrega todas as funções existentes em uma Collection, exceto o m
 ### void offsetSet($offset, $value)
 
 Diferente da coleção, o dicionário não tem um padrão numerico para definição de suas chaves. Assim qualquer valor dos tipos int, float, bool e string podem ser utilizados. Uma particularidade do dicionário é que ele tem a opção de bloquear overrides, ou seja, se você já definiu que **X** é **Y**, o valor de **X** não poderá ser sobrescrito para **Z**.
+
+```php
+$englishDictionary = new Dictionary();
+$englishDictionary->offsetSet('Hello', 'Oi');
+$englishDictionary->offsetSet('Hello', 'Olá');
+```
