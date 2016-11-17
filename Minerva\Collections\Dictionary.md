@@ -15,4 +15,6 @@ $germanDictionary->offsetSet('Hallo', 'Oi');
 $germanDictionary->offsetSet('Hallo', 'Olá'); // OverrideOperationException
 ```
 
-#### Mapeamento
+### void each(callable $callback)
+
+O each funciona igual no [Dictionary](https://github.com/minerva-framework/minerva-collections/wiki/Minerva%5CCollections%5CDictionary), a única diferença é a aceitação de um padrão de chaves flexível que exigiu a reimplementação da interface Iterator na especialização da classe Dictionary.
