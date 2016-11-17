@@ -18,3 +18,17 @@ $germanDictionary->offsetSet('Hallo', 'Olá'); // OverrideOperationException
 ### void each(callable $callback)
 
 O each funciona igual no [Collection](https://github.com/minerva-framework/minerva-collections/wiki/Minerva%5CCollections%5CCollection), a única diferença é a aceitação de um padrão de chaves flexível que exigiu a reimplementação da interface [Iterator](http://php.net/manual/pt_BR/class.iterator.php) na especialização da classe **Dictionary**.
+
+```php
+$dictionary = new Dictionary();
+$dictionary->offsetSet('PHP', 'Personal Home Page');
+$dictionary->offsetSet('PHP', 'Hypertext Preprocessor');
+$dictionary->offsetSet('C++', 'See Plus Plus');
+
+$dictionary->each(function($text, $key){
+   echo "{$key} => {$text}";
+});
+
+// PHP => Hypertext Preprocessor
+// C++ => See Plus Plus
+```
