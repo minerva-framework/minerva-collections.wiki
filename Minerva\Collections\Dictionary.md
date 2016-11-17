@@ -14,3 +14,5 @@ $germanDictionary->setOverrideAllowed(false);
 $germanDictionary->offsetSet('Hallo', 'Oi');
 $germanDictionary->offsetSet('Hallo', 'Olá'); // OverrideOperationException
 ```
+
+#### Mapeamento
