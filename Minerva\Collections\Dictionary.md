@@ -8,4 +8,9 @@ Diferente da coleção, o dicionário não tem um padrão numerico para definiç
 $englishDictionary = new Dictionary();
 $englishDictionary->offsetSet('Hello', 'Oi');
 $englishDictionary->offsetSet('Hello', 'Olá');
+
+$germanDictionary = new Dictionary();
+$germanDictionary->setOverrideAllowed(false);
+$germanDictionary->offsetSet('Hallo', 'Oi');
+$germanDictionary->offsetSet('Hallo', 'Olá'); // OverrideOperationException
 ```
