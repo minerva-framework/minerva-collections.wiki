@@ -1,5 +1,7 @@
 Uma coleção é um conjunto de dados armazenados onde não são identificados por uma chave e sim apenas por sua ordem dentro da array. O modelo de armazenamento é igual o de uma pilha, entretanto sua acessibilidade é a mesma de uma array. Todo tipo de coleção de dados implementa [ArrayAccess](http://php.net/manual/pt_BR/class.arrayaccess.php) e [Iterator](http://php.net/manual/pt_BR/class.iterator.php).
 
+## Métodos
+
 ### void add(mixed $item)
 
 Os dados de uma coleção podem ser inseridos normalmente utilizando o método _**add($item)**_ e o acesso aos dados pode ser feito através do método _**offsetGet($offset)**_, _**each(callable $callback)**_ ou então utilizando a estrutura normal de array uma vez que as coleções implementam a interface [ArrayAccess](http://php.net/manual/pt_BR/class.arrayaccess.php).
