@@ -8,7 +8,9 @@ $callback = function(Zend\EventManager\Event $e){
 $garage = new Collection();
 $garage->getEventManager()->attach('beforeAdd', $callback);
 $garage->add('BMW M3 1995'); // Um carro está sendo adicionado...
-$garage[] = 'Mercedez AMG';  // Um carro está sendo adicionado...
+
+$garage = new Dictionary();
+$garage[0] = 'Mercedez AMG';  // Um carro está sendo adicionado...
 ```
 
 |Evento|Descrição|Parâmetros|
