@@ -1,10 +1,12 @@
 A estrutura de eventos do minerva-collections utiliza a biblioteca [zend-eventmanager](https://framework.zend.com/manual/2.3/en/modules/zend.event-manager.event-manager.html). Sendo assim, não há nada de novo para aprender além do nome dos eventos implementados nas coleções. Os eventos são os mesmos tanto para objetos Collection como para objetos Dictionary.
 
 ```php
+// Evento chamado antes de adicionar um item
 $beforeAdd = function(Zend\EventManager\Event $e){
    echo "Um carro está sendo adicionado...";
 }
 
+// Evento chamado depois de adicionar um item
 $afterAdd = function(Zend\EventManager\Event $e){
    $carros = $e->getTarget()->count();
    echo "A garagem possui {$carros} carro.";
