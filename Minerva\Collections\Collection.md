@@ -186,4 +186,4 @@ echo $paises->count();
 
 ## Eventos
 
-A estrutura de eventos do minerva-collections utiliza a biblioteca zend-eventmanager.
+A estrutura de eventos do minerva-collections utiliza a biblioteca zend-eventmanager. Sendo assim, não há nada de novo para aprender além do nome dos eventos implementados nas coleções.
