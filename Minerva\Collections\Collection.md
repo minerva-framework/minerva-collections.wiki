@@ -183,3 +183,7 @@ $paises->add('Japão');
 echo $paises->count();
 // 3
 ```
+
+## Eventos
+
+A estrutura de eventos do minerva-collections utiliza a biblioteca zend-eventmanager.
