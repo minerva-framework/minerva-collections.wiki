@@ -192,3 +192,5 @@ A estrutura de eventos do minerva-collections utiliza a biblioteca [zend-eventma
 |------|---------|----------|
 |beforeAdd|Disparado antes de um item ser adicionado| $item |
 |afterAdd|Disparado após um item ser adicionado | $item |
+|beforeClear|Disparado antes da coleção ser limpa | |
+|afterClear|Disparado após a coleção ser limpa | |
