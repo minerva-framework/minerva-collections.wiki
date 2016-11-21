@@ -188,6 +188,11 @@ echo $paises->count();
 
 A estrutura de eventos do minerva-collections utiliza a biblioteca [zend-eventmanager](https://framework.zend.com/manual/2.3/en/modules/zend.event-manager.event-manager.html). Sendo assim, não há nada de novo para aprender além do nome dos eventos implementados nas coleções.
 
+```php
+$garage = new Collection();
+$garage->getEventManager()->attach('beforeInsert', $callback);
+```
+
 |Evento|Descrição|Parâmetros|
 |------|---------|----------|
 |beforeAdd|Disparado antes de um item ser adicionado| $item |
