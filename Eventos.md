@@ -7,7 +7,7 @@ $beforeAdd = function(Zend\EventManager\Event $e){
 
 $afterAdd = function(Zend\EventManager\Event $e){
    $carros = $e->getTarget()->count();
-   echo "A garagem possui {$carros} carro.
+   echo "A garagem possui {$carros} carro.";
 }
 
 $garage = new Collection();
